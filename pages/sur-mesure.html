@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiss’Elle — Sur-mesure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="page-shell">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Tiss’Elle accueil">
+        <img src="../assets/images/logo.png" alt="Logo Tiss’Elle" />
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="header-right" id="headerRight">
+        <nav class="main-nav">
+          <a href="../index.html#concept" data-i18n="nav.concept">Concept</a>
+          <a href="../index.html#artisanes" data-i18n="nav.artisans">Artisanes</a>
+          <a href="../index.html#impact" data-i18n="nav.impact">Impact</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="pill pill-primary" href="eshop.html" data-i18n="nav.eshop">E-Shop</a>
+          <a class="pill pill-outline" href="sur-mesure.html" data-i18n="nav.custom">Sur-mesure</a>
+
+          <div class="lang-switcher" id="langSwitcher">
+            <button class="lang-button" id="langButton" aria-expanded="false" aria-label="Choisir une langue">
+              <span class="lang-active">
+                <span class="flag current-flag">🇫🇷</span>
+                <span id="langCurrent" class="current-lang">FR</span>
+              </span>
+              <span class="chevron">⌄</span>
+            </button>
+
+            <div class="lang-menu" id="langMenu">
+              <button class="lang-item lang-option" data-lang="fr">
+                <span>🇫🇷</span><span>Français</span><strong>FR</strong>
+              </button>
+              <button class="lang-item lang-option" data-lang="en">
+                <span>🇬🇧</span><span>English</span><strong>EN</strong>
+              </button>
+              <button class="lang-item lang-option is-soon" data-lang="es">
+                <span>🇪🇸</span><span>Español</span><strong>ES</strong>
+              </button>
+              <button class="lang-item lang-option is-soon" data-lang="pt">
+                <span>🇵🇹</span><span>Português</span><strong>PT</strong>
+              </button>
+              <button class="lang-item lang-option is-soon" data-lang="de">
+                <span>🇩🇪</span><span>Deutsch</span><strong>DE</strong>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="coming-wrap">
+    <div class="container">
+      <div class="coming-card">
+        <p class="section-kicker">SUR-MESURE</p>
+        <h1>En cours de réalisation</h1>
+        <p>
+          Cette page permettra bientôt d’imaginer un tapis personnalisé selon
+          l’espace, les dimensions, la palette et l’identité recherchée.
+        </p>
+        <a class="pill pill-primary" href="../index.html">Retour à l’accueil</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="contact">
+  <div class="container footer-inner footer-clean">
+    <div class="footer-brand">
+      <p class="footer-label">TISS’ELLE</p>
+      <h3>L’art du tapis marocain au service des femmes artisanes</h3>
+      <p class="footer-text">
+        Découvrez une vision plus contemporaine du tapis marocain et accompagnez
+        l’ouverture internationale des femmes artisanes.
+      </p>
+    </div>
+
+    <div class="footer-contact">
+      <p><strong>Maroc</strong></p>
+      <p>contact@tisselle.com</p>
+      <p>+212 6 00 00 00 00</p>
+
+      <div class="footer-socials">
+  <a href="#" aria-label="Instagram" class="social-link">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+  <a href="#" aria-label="Facebook" class="social-link">
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
+  <a href="#" aria-label="Pinterest" class="social-link">
+    <i class="fa-brands fa-pinterest-p"></i>
+  </a>
+  <a href="#" aria-label="WhatsApp" class="social-link">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+</div>
+    </div>
+  </div>
+</footer>
+
+  <script src="../assets/script.js"></script>
+</body>
+</html>

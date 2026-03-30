@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tiss’Elle valorise le tapis marocain et connecte les femmes artisanes au marché international à travers une expérience digitale élégante." />
+  <title>Tiss’Elle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Tiss’Elle accueil">
+        <img src="assets/images/logo.png" alt="Logo Tiss’Elle" />
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="header-right" id="headerRight">
+        <nav class="main-nav">
+          <a href="#concept" data-i18n="nav.concept">Concept</a>
+          <a href="#artisanes" data-i18n="nav.artisans">Artisanes</a>
+          <a href="#impact" data-i18n="nav.impact">Impact</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="pill pill-primary" href="pages/eshop.html" data-i18n="nav.eshop">E-Shop</a>
+          <a class="pill pill-outline" href="pages/sur-mesure.html" data-i18n="nav.custom">Sur-mesure</a>
+
+          <div class="lang-switcher" id="langSwitcher">
+            <button class="lang-button" id="langButton" aria-expanded="false" aria-label="Choisir une langue">
+              <span class="lang-active"><span class="flag">🇫🇷</span><span id="langCurrent">FR</span></span>
+              <span class="chevron">⌄</span>
+            </button>
+            <div class="lang-menu" id="langMenu">
+              <button class="lang-item" data-lang="fr"><span>🇫🇷</span><span>Français</span><strong>FR</strong></button>
+              <button class="lang-item" data-lang="en"><span>🇬🇧</span><span>English</span><strong>EN</strong></button>
+              <button class="lang-item is-soon" data-lang="es"><span>🇪🇸</span><span>Español</span><strong>ES</strong></button>
+              <button class="lang-item is-soon" data-lang="pt"><span>🇵🇹</span><span>Português</span><strong>PT</strong></button>
+              <button class="lang-item is-soon" data-lang="de"><span>🇩🇪</span><span>Deutsch</span><strong>DE</strong></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/images/hero.jpg" alt="Artisane marocaine au métier à tisser" />
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow" data-i18n="hero.eyebrow">TISSAGE MAROCAIN • PATRIMOINE • MARCHÉ INTERNATIONAL</p>
+        <h1>Tiss’Elle</h1>
+        <p class="hero-title" data-i18n="hero.title">Le tapis marocain, porté par les femmes, pensé pour le monde.</p>
+        <p class="hero-text" data-i18n="hero.text">Une plateforme premium pensée pour valoriser les artisanes marocaines, ouvrir l’accès au marché international et préparer une expérience de commande sur mesure.</p>
+        <div class="hero-actions">
+          <a class="pill pill-primary" href="pages/eshop.html" data-i18n="hero.primary">Découvrir l’E-Shop</a>
+          <a class="pill pill-glass" href="pages/sur-mesure.html" data-i18n="hero.secondary">Commander sur mesure</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="concept">
+      <div class="container split-grid">
+        <div class="section-copy">
+          <p class="section-kicker" data-i18n="concept.kicker">TISS’ELLE</p>
+          <h2 data-i18n="concept.title">Quand l’héritage devient opportunité</h2>
+          <p data-i18n="concept.text">Tiss’Elle relie le savoir-faire ancestral du tissage marocain à une expérience digitale contemporaine. Le projet met en lumière la qualité du geste, la beauté de la matière et la valeur du travail des femmes artisanes, tout en créant de nouvelles perspectives commerciales au-delà des frontières.</p>
+          <p class="lead-strong" data-i18n="concept.note">Tradition, visibilité et création sur mesure dans une même expérience de marque.</p>
+        </div>
+        <div class="section-visual visual-large">
+          <img src="assets/images/concept.jpg" alt="Métier à tisser et bobines colorées" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-accent">
+      <div class="container section-center">
+        <p class="section-kicker" data-i18n="mission.kicker">VISION & MISSION</p>
+        <h2 data-i18n="mission.title">Valoriser un patrimoine, autonomiser des femmes</h2>
+        <p class="section-intro" data-i18n="mission.text">Notre mission est de faire rayonner le tapis marocain tout en offrant aux artisanes une visibilité internationale, une rémunération plus juste et des opportunités durables.</p>
+        <div class="card-grid four">
+          <article class="info-card">
+            <h3 data-i18n="mission.c1t">Autonomie économique</h3>
+            <p data-i18n="mission.c1d">Créer un accès direct à une clientèle internationale et à une meilleure valorisation du travail artisanal.</p>
+          </article>
+          <article class="info-card">
+            <h3 data-i18n="mission.c2t">Patrimoine vivant</h3>
+            <p data-i18n="mission.c2d">Préserver les techniques de tissage transmises de génération en génération.</p>
+          </article>
+          <article class="info-card">
+            <h3 data-i18n="mission.c3t">Création sur mesure</h3>
+            <p data-i18n="mission.c3d">Permettre à chaque client d’imaginer un tapis adapté à son espace, à ses couleurs et à son histoire.</p>
+          </article>
+          <article class="info-card">
+            <h3 data-i18n="mission.c4t">Rayonnement culturel</h3>
+            <p data-i18n="mission.c4d">Porter l’identité du tapis marocain dans un univers digital plus élégant, plus accessible et plus crédible.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container split-grid reverse">
+        <div class="section-visual visual-tall">
+          <img src="assets/images/process.jpg" alt="Mains en train de tisser" />
+        </div>
+        <div class="section-copy">
+          <p class="section-kicker" data-i18n="process.kicker">PROCESSUS ARTISANAL</p>
+          <h2 data-i18n="process.title">Un savoir-faire d’exception</h2>
+          <div class="process-list">
+            <div class="process-item"><span>01</span><div><h3 data-i18n="process.s1t">Choix des matières</h3><p data-i18n="process.s1d">Laine, textures et nuances sont sélectionnées avec soin pour garantir chaleur, qualité et authenticité.</p></div></div>
+            <div class="process-item"><span>02</span><div><h3 data-i18n="process.s2t">Préparation du métier</h3><p data-i18n="process.s2d">Le métier à tisser est préparé avec précision pour accueillir une création équilibrée et durable.</p></div></div>
+            <div class="process-item"><span>03</span><div><h3 data-i18n="process.s3t">Tissage à la main</h3><p data-i18n="process.s3d">Chaque geste porte une histoire, une maîtrise du rythme et une attention portée au moindre détail.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="artisanes">
+      <div class="container split-grid">
+        <div class="section-copy">
+          <p class="section-kicker" data-i18n="artisans.kicker">ARTISANES</p>
+          <h2 data-i18n="artisans.title">Des femmes au cœur de la création</h2>
+          <p data-i18n="artisans.text">Derrière chaque tapis, il y a une histoire, une expérience, un regard et un héritage. Tiss’Elle met en avant les artisanes marocaines avec une approche plus humaine, plus contemporaine et plus respectueuse de leur savoir-faire.</p>
+        </div>
+        <div class="section-visual visual-portrait">
+          <img src="assets/images/artisanes.jpg" alt="Artisane marocaine devant un tapis" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container section-center">
+        <p class="section-kicker" data-i18n="services.kicker">SERVICES</p>
+        <h2 data-i18n="services.title">Deux univers, une même exigence</h2>
+        <div class="service-grid">
+          <article class="service-card">
+            <img src="assets/images/eshop.jpg" alt="Sélection de tapis marocains" />
+            <div class="service-body">
+              <h3 data-i18n="services.s1t">E-Shop</h3>
+              <p data-i18n="services.s1d">Une sélection de pièces fortes, prêtes à être découvertes dans une expérience d’achat plus claire et plus inspirante.</p>
+              <a class="text-link" href="pages/eshop.html" data-i18n="services.link">Voir la page</a>
+            </div>
+          </article>
+          <article class="service-card">
+            <img src="assets/images/custom.jpg" alt="Tapis contemporain coloré" />
+            <div class="service-body">
+              <h3 data-i18n="services.s2t">Sur-mesure</h3>
+              <p data-i18n="services.s2d">Un espace pensé pour imaginer un tapis personnalisé selon les dimensions, les couleurs, l’ambiance et l’identité du lieu.</p>
+              <a class="text-link" href="pages/sur-mesure.html" data-i18n="services.link">Voir la page</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-accent" id="impact">
+      <div class="container section-center">
+        <p class="section-kicker" data-i18n="trust.kicker">EXPÉRIENCE DE MARQUE</p>
+        <h2 data-i18n="trust.title">Une expérience pensée pour inspirer confiance</h2>
+        <div class="card-grid three">
+          <article class="quote-card"><p data-i18n="trust.q1">“Un projet qui valorise l’authenticité sans perdre en élégance digitale.”</p><strong data-i18n="trust.a1">Direction artistique</strong></article>
+          <article class="quote-card"><p data-i18n="trust.q2">“Le concept relie parfaitement patrimoine, design et ouverture à l’international.”</p><strong data-i18n="trust.a2">Vision produit</strong></article>
+          <article class="quote-card"><p data-i18n="trust.q3">“Tiss’Elle donne une place centrale aux artisanes tout en rendant le service plus lisible pour le client final.”</p><strong data-i18n="trust.a3">Expérience utilisateur</strong></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container section-center">
+        <p class="section-kicker" data-i18n="impact.kicker">IMPACT</p>
+        <h2 data-i18n="impact.title">Un impact qui dépasse le produit</h2>
+        <div class="card-grid four stats-grid">
+          <article class="stat-card"><h3>200+</h3><p data-i18n="impact.s1">artisanes valorisées</p></article>
+          <article class="stat-card"><h3>100%</h3><p data-i18n="impact.s2">fait main au Maroc</p></article>
+          <article class="stat-card"><h3 data-i18n="impact.s3t">International</h3><p data-i18n="impact.s3">ouverture vers de nouveaux marchés</p></article>
+          <article class="stat-card"><h3 data-i18n="impact.s4t">Patrimoine</h3><p data-i18n="impact.s4">savoir-faire préservé</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container cta-block">
+        <div>
+          <p class="section-kicker" data-i18n="cta.kicker">REJOIGNEZ L’AVENTURE</p>
+          <h2 data-i18n="cta.title">Soutenez un artisanat d’exception</h2>
+          <p data-i18n="cta.text">Découvrez une vision plus contemporaine du tapis marocain et accompagnez l’ouverture internationale des femmes artisanes.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="pill pill-primary" href="pages/eshop.html" data-i18n="cta.primary">Accéder à l’E-Shop</a>
+          <a class="pill pill-outline" href="pages/sur-mesure.html" data-i18n="cta.secondary">Créer un tapis sur mesure</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+ <footer class="site-footer" id="contact">
+  <div class="container footer-inner footer-clean">
+    <div class="footer-brand">
+      <p class="footer-label">TISS’ELLE</p>
+      <h3>L’art du tapis marocain au service des femmes artisanes</h3>
+      <p class="footer-text">
+        Découvrez une vision plus contemporaine du tapis marocain et accompagnez
+        l’ouverture internationale des femmes artisanes.
+      </p>
+    </div>
+
+    <div class="footer-contact">
+      <p><strong>Maroc</strong></p>
+      <p>contact@tisselle.com</p>
+      <p>+212 6 00 00 00 00</p>
+
+      <div class="footer-socials">
+  <a href="#" aria-label="Instagram" class="social-link">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+  <a href="#" aria-label="Facebook" class="social-link">
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
+  <a href="#" aria-label="Pinterest" class="social-link">
+    <i class="fa-brands fa-pinterest-p"></i>
+  </a>
+  <a href="#" aria-label="WhatsApp" class="social-link">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+</div>
+    </div>
+  </div>
+</footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
